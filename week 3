@@ -1,0 +1,67 @@
+# 🏠 House Price Prediction Web App
+
+## Project Overview
+
+This project is an interactive House Price Prediction Web Application developed using Python and Streamlit.
+
+The application uses a Machine Learning model to estimate house prices based on user-provided housing information.
+
+## Technologies Used
+
+- Python
+- Streamlit
+- Pandas
+- NumPy
+- Scikit-learn
+- Joblib
+- Matplotlib
+
+## Features
+
+- Interactive sliders for house details.
+- Instant house price predictions.
+- Input validation.
+- Missing model file error handling.
+- House price distribution histogram.
+- Visual comparison of predicted price with the price distribution.
+
+## Project Structure
+
+- app.py – Main Streamlit application.
+- price_model.joblib – Trained Machine Learning model.
+- housing.csv – Housing dataset.
+- requirements.txt – Project dependencies.
+
+## Installation
+
+Install the required libraries:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Run Application
+
+```bash
+streamlit run app.py
+```
+
+## Testing
+
+Five input combinations were tested, including extreme values and invalid inputs.
+
+The application was also checked for missing model files and prediction consistency with the Week 2 notebook.
+
+Actual test results and unusual predictions should be documented here.
+
+## Learning Outcomes
+
+- Learned to build interactive web applications using Streamlit.
+- Integrated a trained Machine Learning model into a web application.
+- Implemented input validation.
+- Learned model caching and error handling.
+- Visualized house price predictions.
+
+## Conclusion
+
+This project demonstrates how Machine Learning models can be integrated into interactive web applications to make predictions accessible to users.
